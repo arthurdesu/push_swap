@@ -6,7 +6,7 @@
 /*   By: mouad <mouad@student.1337.ma>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/12 16:23:33 by mouad             #+#    #+#             */
-/*   Updated: 2026/12/13 17:23:38 by mouad            ###   ########.fr       */
+/*   Updated: 2026/12/13 20:29:03 by mouad            ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -50,6 +50,7 @@ typedef struct s_ops {
 }   t_ops;
 
 // Start sorting algorithms:
+void    ft_radix_sort(t_stack **a, t_stack **b, t_ops *ops);
 void    ft_selection_sort(t_stack **a, t_stack **b, t_ops *ops);
 // End sorting algorithms
 

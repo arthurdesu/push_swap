@@ -9,7 +9,8 @@ SRC		= push_swap.c \
 	ft_push.c \
 	ft_rotate.c \
 	ft_reverce_rotate.c \
-	ft_selection_sort.c 
+	ft_selection_sort.c \
+	ft_radix_sort.c
 
 OBJ		= $(SRC:.c=.o)
 HEADER	= push_swap.h

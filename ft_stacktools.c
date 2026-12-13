@@ -6,7 +6,7 @@
 /*   By: mouad <mouad@student.1337.ma>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/13 08:05:43 by mouad             #+#    #+#             */
-/*   Updated: 2026/12/13 16:53:27 by mouad            ###   ########.fr       */
+/*   Updated: 2026/12/13 20:40:16 by mouad            ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -56,6 +56,7 @@ int ft_stacksize(t_stack **s)
     t_stack *curr;
     int     size;
 
+    size = 0;
     curr = *s;
     while (curr)
     {
