@@ -6,7 +6,7 @@
 /*   By: mouad <mouad@student.1337.ma>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/12 16:23:33 by mouad             #+#    #+#             */
-/*   Updated: 2026/12/13 09:23:12 by mouad            ###   ########.fr       */
+/*   Updated: 2026/12/13 11:49:56 by mouad            ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -63,6 +63,7 @@ void    ft_flags(t_flags *flags, char **av, int *i);
 t_stack *ft_stacknew(int nbr);
 t_stack *ft_stacklast(t_stack **a);
 void    ft_stackclear(t_stack **a);
+void    ft_setindex(t_stack **a);
 int     ft_issort(t_stack **a);
 // End stack tools
 

@@ -6,7 +6,7 @@
 /*   By: mouad <mouad@student.1337.ma>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/13 11:34:33 by mouad             #+#    #+#             */
-/*   Updated: 2026/12/13 11:38:51 by mouad            ###   ########.fr       */
+/*   Updated: 2026/12/13 11:54:53 by mouad            ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -34,9 +34,14 @@ void    ft_setindex(t_stack **a)
     curr_i = *a;
     while (curr_i)
     {
-        curr_j = curr_i->next;
+        curr_j = *a;
         while (curr_j)
         {
+            if (curr_j != curr_i && curr_i->nbr == curr_j->nbr)
+            {
+                ft_stackclear(a);
+                exit (ft_putstr_fd(2, "Error\n"));
+            }
             if (curr_i->nbr > curr_j->nbr)
                 curr_i->idx++;
             curr_j = curr_j->next;
