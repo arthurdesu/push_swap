@@ -6,7 +6,7 @@
 /*   By: mouad <mouad@student.1337.ma>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/12 18:48:33 by mouad             #+#    #+#             */
-/*   Updated: 2026/12/13 11:58:05 by mouad            ###   ########.fr       */
+/*   Updated: 2026/12/13 17:23:53 by mouad            ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -56,12 +56,10 @@ static void ft_fill(t_stack **a, char **args)
     }
 }
 
-void    ft_stack_fill(t_stack **a, char **av)
+void    ft_stackfill(t_stack **a, char **av, int i)
 {
     char    **args;
-    int     i;
 
-    i = 1;
     while (av[i])
     {
         args = ft_split(av[i++], ' ');

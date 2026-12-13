@@ -6,7 +6,7 @@
 /*   By: mouad <mouad@student.1337.ma>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/13 11:34:33 by mouad             #+#    #+#             */
-/*   Updated: 2026/12/13 11:54:53 by mouad            ###   ########.fr       */
+/*   Updated: 2026/12/13 17:20:23 by mouad            ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -48,4 +48,29 @@ void    ft_setindex(t_stack **a)
         }
         curr_i = curr_i->next;
     }
+}
+
+float ft_disorder(t_stack **a)
+{
+    float   total_pairs;
+    float   mistakes;
+    t_stack *curr_i;
+    t_stack *curr_j;
+
+    curr_i = *a;
+    mistakes = 0;
+    total_pairs = 0;
+    while (curr_i)
+    {
+        curr_j = curr_i->next;
+        while (curr_j)
+        {
+            total_pairs++;
+            if (curr_i->idx > curr_j->idx)
+                mistakes++;
+            curr_j = curr_j->next;
+        }
+        curr_i = curr_i->next;
+    }
+    return (mistakes / total_pairs);
 }

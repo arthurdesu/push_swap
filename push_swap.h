@@ -6,7 +6,7 @@
 /*   By: mouad <mouad@student.1337.ma>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/12 16:23:33 by mouad             #+#    #+#             */
-/*   Updated: 2026/12/13 11:49:56 by mouad            ###   ########.fr       */
+/*   Updated: 2026/12/13 17:23:38 by mouad            ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -47,23 +47,34 @@ typedef struct s_ops {
     int     rb;
     int     rra;
     int     rrb;
-    float   disorder;
 }   t_ops;
 
 // Start sorting algorithms:
-// void    ft_selection_sort(t_stack **a, t_stack **b, t_ops *ops);
+void    ft_selection_sort(t_stack **a, t_stack **b, t_ops *ops);
 // End sorting algorithms
 
 // Start main functions:
-void    ft_stack_fill(t_stack **a, char **av);
+void    ft_stackfill(t_stack **a, char **av, int i);
 void    ft_flags(t_flags *flags, char **av, int *i);
+void    ft_sort(t_stack **a, t_stack **b, t_flags *flags);
 // End main functions
+
+// Start moves:
+void    pa(t_stack **a, t_stack **b, t_ops *ops);
+void    pb(t_stack **a, t_stack **b, t_ops *ops);
+void    ra(t_stack **a, t_ops *ops);
+void    rb(t_stack **b, t_ops *ops);
+void    rra(t_stack **a, t_ops *ops);
+void    rrb(t_stack **b, t_ops *ops);
+// End moves
 
 // Start stack tools:
 t_stack *ft_stacknew(int nbr);
 t_stack *ft_stacklast(t_stack **a);
+float   ft_disorder(t_stack **a);
 void    ft_stackclear(t_stack **a);
 void    ft_setindex(t_stack **a);
+int     ft_stacksize(t_stack **s);
 int     ft_issort(t_stack **a);
 // End stack tools
 

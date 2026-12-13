@@ -6,7 +6,7 @@
 /*   By: mouad <mouad@student.1337.ma>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/12 16:33:24 by mouad             #+#    #+#             */
-/*   Updated: 2026/12/13 11:56:39 by mouad            ###   ########.fr       */
+/*   Updated: 2026/12/13 18:14:50 by mouad            ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -14,22 +14,25 @@
 
 int main(int ac, char **av)
 {
-    t_stack *a;
     t_flags flags;
+    t_stack *a;
+    t_stack *b;
     int     i;
 
     i = 1;
     a = NULL;
+    b = NULL;
     flags = (t_flags){0};
     if (ac < 2)
         return (1);
     ft_flags(&flags, av, &i);
-    ft_stack_fill(&a, av);
+    ft_stackfill(&a, av, i);
+    ft_sort(&a, &b, &flags);
     printf("\n========================================\n");
     t_stack *curr = a;
     while (curr)
     {
-        printf("Index [%d]: Number [%d] \n", curr->idx, curr->nbr);
+        printf("A --> Index [%d]: Number [%d] \n", curr->idx, curr->nbr);
         curr = curr->next;
     }
     printf("========================================\n");

@@ -6,7 +6,7 @@
 /*   By: mouad <mouad@student.1337.ma>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/13 08:05:43 by mouad             #+#    #+#             */
-/*   Updated: 2026/12/13 11:34:30 by mouad            ###   ########.fr       */
+/*   Updated: 2026/12/13 16:53:27 by mouad            ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -49,4 +49,18 @@ void    ft_stackclear(t_stack **a)
         free(curr);
         curr = tmp;
     }
+}
+
+int ft_stacksize(t_stack **s)
+{
+    t_stack *curr;
+    int     size;
+
+    curr = *s;
+    while (curr)
+    {
+        size++;
+        curr = curr->next;
+    }
+    return (size);
 }
