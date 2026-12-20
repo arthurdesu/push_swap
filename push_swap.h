@@ -6,7 +6,7 @@
 /*   By: mouad <mouad@student.1337.ma>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/12 16:23:33 by mouad             #+#    #+#             */
-/*   Updated: 2026/12/13 20:29:03 by mouad            ###   ########.fr       */
+/*   Updated: 2026/12/20 11:08:22 by mouad            ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -51,6 +51,7 @@ typedef struct s_ops {
 
 // Start sorting algorithms:
 void    ft_radix_sort(t_stack **a, t_stack **b, t_ops *ops);
+void    ft_chunk_sort(t_stack **a, t_stack **b, t_ops *ops);
 void    ft_selection_sort(t_stack **a, t_stack **b, t_ops *ops);
 // End sorting algorithms
 
@@ -86,5 +87,11 @@ int     ft_atoi(char *nb, int *check);
 int     ft_putstr_fd(int fd, char *s);
 int     ft_strncmp(char *s1, char *s2, int n);
 // End string tools
+
+// Start tools:
+int     ft_sqrt(int n);
+int     ft_maxpos(t_stack **s);
+int     ft_inrange(t_stack **a, int range);
+// End tools
 
 #endif

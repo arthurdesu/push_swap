@@ -6,7 +6,7 @@
 /*   By: mouad <mouad@student.1337.ma>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/13 08:04:30 by mouad             #+#    #+#             */
-/*   Updated: 2026/12/13 18:13:54 by mouad            ###   ########.fr       */
+/*   Updated: 2026/12/20 11:45:26 by mouad            ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -47,12 +47,11 @@ void    ft_selection_sort(t_stack **a, t_stack **b, t_ops *ops)
         while ((*a)->next)
         {
             pos = ft_minpos(a);
-            if (pos <= size / 2)
+            if (pos < size / 2)
                 while (pos--)
                     ra(a, ops);
             else
             {
-                printf("%d\n", pos);
                 pos = size - pos;
                 while (pos--)
                     rra(a, ops);

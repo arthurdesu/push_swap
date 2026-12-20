@@ -5,12 +5,14 @@ SRC		= push_swap.c \
 	ft_stacktools.c \
 	ft_stackvalidation.c \
 	ft_strtools.c \
+	ft_tools.c \
 	ft_split.c \
 	ft_push.c \
 	ft_rotate.c \
 	ft_reverce_rotate.c \
 	ft_selection_sort.c \
-	ft_radix_sort.c
+	ft_radix_sort.c \
+	ft_chunk_sort.c
 
 OBJ		= $(SRC:.c=.o)
 HEADER	= push_swap.h

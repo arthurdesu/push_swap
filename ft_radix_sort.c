@@ -6,7 +6,7 @@
 /*   By: mouad <mouad@student.1337.ma>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/13 20:21:35 by mouad             #+#    #+#             */
-/*   Updated: 2026/12/13 21:01:49 by mouad            ###   ########.fr       */
+/*   Updated: 2026/12/20 10:30:17 by mouad            ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -40,6 +40,8 @@ void    ft_radix_sort(t_stack **a, t_stack **b, t_ops *ops)
 
     bit = 0;
     bits = ft_bits(a);
+    if (ft_issort(a))
+        return ;
     while (bit < bits)
     {
         size = ft_stacksize(a);
